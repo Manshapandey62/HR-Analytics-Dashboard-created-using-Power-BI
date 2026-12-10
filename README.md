@@ -1,6 +1,6 @@
-# 📊 HR-Analytics-Dashboard – created using-Power-BI
+# HR-Analytics-Dashboard – created using-Power-BI
 
-## 📌 Project Overview
+##  Project Overview
 
 **HR-Analytics-Dashboard-created-using-Power-BI** is an interactive HR Analytics project developed using **Microsoft Power BI**.
 
@@ -8,7 +8,7 @@ The dashboard helps analyze employee data, workforce trends, employee attrition,
 
 ---
 
-## 🎯 Business Objectives
+##  Business Objectives
 
 - Analyze the overall employee workforce
 - Understand employee attrition
@@ -20,20 +20,20 @@ The dashboard helps analyze employee data, workforce trends, employee attrition,
 
 ---
 
-## 📈 Key KPIs
+##  Key KPIs
 
 | KPI | Description |
 |---|---|
-| 👥 Total Employees | Total number of employees |
-| 📉 Attrition | Number of employees who left the organization |
-| 📊 Attrition Rate | Percentage of employees who left |
-| 💰 Average Salary | Average employee salary |
-| 🎂 Average Age | Average employee age |
-| ⏳ Average Experience | Average years of employee experience |
+|  Total Employees | Total number of employees |
+|  Attrition | Number of employees who left the organization |
+|  Attrition Rate | Percentage of employees who left |
+|  Average Salary | Average employee salary |
+|  Average Age | Average employee age |
+|  Average Experience | Average years of employee experience |
 
 ---
 
-## 📊 Dashboard Features
+##  Dashboard Features
 
 ### 1. Workforce Overview
 
@@ -70,7 +70,7 @@ The dashboard includes interactive filters and slicers for:
 
 ---
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 
 - **Microsoft Power BI**
 - **Power Query**
@@ -82,7 +82,7 @@ The dashboard includes interactive filters and slicers for:
 
 ---
 
-## 🔄 Data Analysis Process
+##  Data Analysis Process
 
 ```text
 Raw HR Data
